@@ -1,0 +1,73 @@
+name: Ошибка в BMW Service Tool
+description: Подключение, чтение блоков, сервисные функции и обновления
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Это публичный отчёт.** Скройте VIN, госномер, имя, адреса и идентификаторы устройств.
+        Не прикладывайте полный журнал, архивы BMW, ключи или пароли.
+        Если пропал ответ после записи, не повторяйте её ради отчёта. Укажите последнее сообщение приложения.
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения и данных
+      placeholder: Версия APK, версия базы, при наличии
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Телефон и Android
+      placeholder: Samsung Galaxy, Android 17
+    validations:
+      required: true
+  - type: dropdown
+    id: adapter
+    attributes:
+      label: Как подключались
+      options:
+        - K+DCAN через USB OTG
+        - OBDLink CX
+        - OBDLink MX+
+        - MHD Universal в режиме ENET
+        - THOR Wi-Fi
+        - Деморежим
+        - Без подключения к машине
+        - Другой адаптер
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Машина и блок
+      description: Для диагностики укажите кузов, год, двигатель, имя блока и код ошибки. VIN не нужен.
+      placeholder: X5 E70, 2007, N62B48, PDC_65_2, 9E38
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что делали
+      description: С какого экрана начали, какие кнопки нажали, на каком шаге заметили проблему.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Какой результат получили и чего ожидали
+      description: Укажите точный текст ошибки и было ли подтверждение записи от блока.
+    validations:
+      required: true
+  - type: textarea
+    id: trace
+    attributes:
+      label: Фрагмент debug.log без личных данных
+      description: При необходимости вставьте несколько строк вокруг ошибки. Перед публикацией проверьте содержимое вручную.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Проверка перед публикацией
+      options:
+        - label: Я проверил текст и вложения. В них нет VIN, личных данных, ключей и паролей.
+          required: true
