@@ -3,7 +3,7 @@ set -euo pipefail
 export LC_ALL=C
 if [[ $# != 2 || ! -f "$1" ]]; then
     printf '%s\n' 'Usage: verify-signature.sh path/to/BMW-Service-Tool.apk trusted-certificate-sha256' >&2
-    printf '%s\n' 'Use the certificate fingerprint obtained separately from https://github.com/bac-w/bmw-service-tool.' >&2
+    printf '%s\n' 'Obtain the trusted certificate fingerprint independently of the APK. https://github.com/bac-w/bmw-service-tool' >&2
     exit 2
 fi
 apk=$(cd "$(dirname "$1")" && printf '%s/%s' "$(pwd -P)" "$(basename "$1")")

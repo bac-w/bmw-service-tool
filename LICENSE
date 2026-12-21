@@ -1,0 +1,80 @@
+BMW Service Tool
+https://github.com/bac-w/bmw-service-tool
+
+РУССКИЙ
+
+Лицензия на личное использование
+Редакция от 22 декабря 2026 года
+
+1. Что разрешено
+
+Правообладатель BMW Service Tool предоставляет вам безвозмездную простую (неисключительную) лицензию на личное некоммерческое использование приложения, прилагаемых материалов и их обновлений во всех странах на срок действия исключительного права. Вы можете загружать, устанавливать, хранить и запускать приложение на своих устройствах Android, использовать его для диагностики и обслуживания автомобиля, сохранять свои отчёты и передавать их выбранному вами специалисту. Работать с автомобилем можно только с разрешения владельца.
+
+2. Как принять условия
+
+До подключения можно открыть приложение, прочитать эти условия, посмотреть справку и настройки. Чтобы начать работу с автомобилем, на экране «Перед подключением» отметьте «Принимаю условия лицензии и понимаю риски» и нажмите «Принять и подключиться». Этим вы принимаете указанную редакцию лицензии. Если вы не согласны, нажмите «Отмена» и не используйте приложение для работы с автомобилем. После изменения текста потребуется новое согласие.
+
+3. Ограничения использования
+
+Для коммерческого применения, в том числе в автосервисе, продажи, распространения, передачи прав третьим лицам, публикации исходного кода, изменения или переупаковки приложения нужно предварительное письменное разрешение правообладателя. Это касается и повторного использования авторского кода, конкретной реализации функций, интерфейса, логотипов, графики и текстов в других продуктах. Эти ограничения не затрагивают действия, которые применимый закон прямо разрешает без согласия правообладателя. Публичный доступ к репозиторию сам по себе таких прав не предоставляет.
+
+4. Ответственность за ваши действия
+
+Все действия с автомобилем вы выполняете на свой страх и риск. Вы решаете, к какому автомобилю и блоку подключаться, какую команду отправлять, какие значения вводить и как использовать результат. Вы отвечаете за соблюдение требований закона, инструкций изготовителя и мер безопасности. Не пользуйтесь приложением за рулём во время движения.
+
+Перед работой проверьте совместимость автомобиля, блока и адаптера. Обеспечьте безопасные условия, устойчивое питание и связь. Сохраните исходные параметры и отчёт до записи или удаления ошибок. Неверные значения, несовместимость или обрыв связи при записи могут привести к потере данных, повреждению блоков, неожиданному движению механизмов, отказу систем автомобиля, травмам или ущербу третьим лицам. Не запускайте операцию, если не понимаете последствий или не знаете, как проверить результат.
+
+5. Точность и гарантии
+
+Приложение и данные предоставляются «как есть» в пределах, допускаемых законом. Разработчик не гарантирует совместимость со всеми автомобилями, отсутствие ошибок, непрерывную работу, точность перевода и расчётов или определённый результат ремонта. Данные могут быть неполными или устаревшими. Сверяйте их с документацией изготовителя и фактическим состоянием автомобиля. Отсутствие кодов, сброс ошибки и сообщение об успешной операции не подтверждают исправность или безопасность автомобиля. При сомнениях обратитесь к квалифицированному специалисту.
+
+6. Пределы ответственности
+
+В той мере, в какой это допускает применимое право, разработчик и правообладатель не несут ответственности за ваши действия и их последствия, в том числе за решения по диагностике и ремонту, введённые параметры, отправленные команды и использование стороннего оборудования. В этих же пределах исключается ответственность за потерю данных, расходы на ремонт, восстановление и эвакуацию, простой, упущенную выгоду и иной ущерб, связанный с использованием приложения или невозможностью его использовать.
+
+Условия лицензии не отменяют обязательные гарантии и права потребителей, когда они применимы. Нельзя исключить или ограничить ответственность, если это запрещено законом, в частности за умышленное нарушение обязательств или за вред жизни, здоровью или имуществу в предусмотренных законом случаях. Если отдельное условие неприменимо, остальные действуют в допустимых законом пределах.
+
+7. Данные и права третьих лиц
+
+В отчётах и журналах могут быть VIN, адреса устройств и ответы блоков. Проверяйте файлы перед отправкой. Не публикуйте чужие данные без законного основания. Отметка о принятой редакции хранится на устройстве. Для проверки обновлений приложение обращается к GitHub.
+
+Права на сторонние данные, программы, названия и товарные знаки сохраняются за их владельцами. Для сторонних компонентов действуют их собственные лицензии. BMW Service Tool — независимый проект, не связанный с BMW AG.
+
+ENGLISH
+
+Personal use license
+Revision of 22 December 2026
+
+1. Permitted use
+
+The rights holder grants you a non-exclusive license, free of charge, to use BMW Service Tool, the accompanying materials and their updates for personal, non-commercial purposes worldwide for the duration of the exclusive rights. You may download, install, store and run the app on your Android devices, use it for vehicle diagnostics and maintenance, save your own reports and share them with a specialist of your choice. You must have the vehicle owner’s permission.
+
+2. Accepting these terms
+
+Before connecting, you may open the app and review these terms, Help and Settings. To start working on a vehicle, select “I accept the license terms and understand the risks” on the “Before you connect” screen and tap “Accept and connect”. This means you accept this revision of the license. If you disagree, tap “Cancel” and do not use the app to work on a vehicle. You will be asked to accept the terms again if the text changes.
+
+3. Restrictions
+
+Commercial use, including use in a repair shop, sale, redistribution, sublicensing, publication of source code, modification and repackaging require prior written permission from the rights holder. This also applies to reuse of the original code, specific implementation of features, interface, logos, artwork and text in other products. These restrictions do not affect rights that applicable law expressly grants without the rights holder’s consent. Public access to the repository does not by itself grant these rights.
+
+4. Your decisions and responsibilities
+
+You perform all work on the vehicle at your own risk. You decide which vehicle and control unit to connect to, which commands to send, which values to enter and how to use the results. You are responsible for complying with the law, the manufacturer’s instructions and safety precautions. Do not operate the app while driving.
+
+Check compatibility with the vehicle, control unit and adapter. Provide a safe working environment, stable power and a reliable connection. Save the original settings and a report before writing data or clearing faults. Incorrect values, incompatibility or a lost connection during a write can cause data loss, damage to control units, unexpected movement of vehicle components, system failure, injury or harm to others. Do not start a procedure unless you understand the consequences and know how to verify the result.
+
+5. Accuracy and warranties
+
+To the extent permitted by law, the app and its data are provided “as is”. The developer does not warrant compatibility with every vehicle, error-free or uninterrupted operation, accurate translations or calculations, or a particular repair outcome. Information can be incomplete or out of date. Check it against the manufacturer’s documentation and the actual condition of the vehicle. An empty fault list, a cleared fault or a successful operation does not establish that the vehicle is roadworthy or safe. Consult a qualified technician if in doubt.
+
+6. Limits of liability
+
+To the extent permitted by applicable law, the developer and rights holder are not liable for your actions or their consequences, including diagnostic and repair decisions, values entered, commands sent or use of third-party equipment. To the same extent, liability is excluded for data loss, costs of repair, recovery or towing, downtime, lost profits and other damage arising from use of the app or inability to use it.
+
+These terms preserve mandatory warranties and consumer rights where applicable. Nothing excludes or limits liability where prohibited by law, including liability for intentional breach of obligations or for death, personal injury or property damage in cases covered by mandatory law. If a provision cannot be enforced, the remaining provisions continue to apply to the extent permitted by law.
+
+7. Data and third-party rights
+
+Reports and logs may contain the VIN, device addresses and control unit responses. Review files before sharing them. Do not publish other people’s data without a lawful basis. The app records acceptance of this revision on the device. It contacts GitHub to check for updates.
+
+Third-party data, software, names and trademarks remain the property of their respective owners. Third-party components are subject to their own licenses. BMW Service Tool is an independent project with no affiliation to BMW AG.
